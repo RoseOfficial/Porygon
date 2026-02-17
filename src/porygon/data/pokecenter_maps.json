@@ -1,0 +1,9 @@
+{
+  "centers": [
+    {"map_id": 41, "name": "Viridian Pokemon Center", "nearest_outdoor": 1},
+    {"map_id": 58, "name": "Pewter Pokemon Center", "nearest_outdoor": 2},
+    {"map_id": 64, "name": "Cerulean Pokemon Center", "nearest_outdoor": 3},
+    {"map_id": 68, "name": "Mt Moon Pokemon Center", "nearest_outdoor": 15}
+  ],
+  "pokecenter_map_ids": [41, 58, 64, 68]
+}

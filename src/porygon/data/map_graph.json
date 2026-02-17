@@ -1,0 +1,26 @@
+{
+  "edges": [
+    {"from": 0, "to": 12, "from_x": 5, "from_y": 0, "to_x": 5, "to_y": 17, "requires_hm": null, "one_way": false, "note": "Pallet Town <-> Route 1"},
+    {"from": 12, "to": 1, "from_x": 5, "from_y": 0, "to_x": 5, "to_y": 17, "requires_hm": null, "one_way": false, "note": "Route 1 <-> Viridian City"},
+    {"from": 1, "to": 13, "from_x": 9, "from_y": 0, "to_x": 3, "to_y": 35, "requires_hm": null, "one_way": false, "note": "Viridian City <-> Route 2"},
+    {"from": 13, "to": 51, "from_x": 3, "from_y": 19, "to_x": 1, "to_y": 43, "requires_hm": null, "one_way": false, "note": "Route 2 <-> Viridian Forest (through gate)"},
+    {"from": 51, "to": 2, "from_x": 1, "from_y": 0, "to_x": 5, "to_y": 17, "requires_hm": null, "one_way": false, "note": "Viridian Forest <-> Pewter City (through gate)"},
+    {"from": 2, "to": 14, "from_x": 17, "from_y": 9, "to_x": 0, "to_y": 3, "requires_hm": null, "one_way": false, "note": "Pewter City <-> Route 3"},
+    {"from": 14, "to": 15, "from_x": 35, "from_y": 3, "to_x": 0, "to_y": 3, "requires_hm": null, "one_way": false, "note": "Route 3 <-> Route 4 (via Mt Moon)"},
+    {"from": 15, "to": 3, "from_x": 17, "from_y": 3, "to_x": 0, "to_y": 9, "requires_hm": null, "one_way": false, "note": "Route 4 <-> Cerulean City"},
+    {"from": 3, "to": 35, "from_x": 10, "from_y": 0, "to_x": 5, "to_y": 17, "requires_hm": null, "one_way": false, "note": "Cerulean City <-> Route 24 / Nugget Bridge"},
+    {"from": 35, "to": 36, "from_x": 5, "from_y": 0, "to_x": 0, "to_y": 3, "requires_hm": null, "one_way": false, "note": "Route 24 <-> Route 25 / Bill's House"},
+    {"from": 1, "to": 33, "from_x": 0, "from_y": 9, "to_x": 17, "to_y": 5, "requires_hm": null, "one_way": false, "note": "Viridian City <-> Route 22"},
+    {"from": 3, "to": 20, "from_x": 17, "from_y": 9, "to_x": 0, "to_y": 3, "requires_hm": "cut", "one_way": false, "note": "Cerulean City <-> Route 9 (requires Cut)"}
+  ],
+  "pokemon_centers": {
+    "1": {"map_id": 41, "name": "Viridian Pokemon Center", "city_map": 1},
+    "2": {"map_id": 58, "name": "Pewter Pokemon Center", "city_map": 2},
+    "3": {"map_id": 64, "name": "Cerulean Pokemon Center", "city_map": 3},
+    "4": {"map_id": 68, "name": "Mt Moon Pokemon Center", "city_map": 15}
+  },
+  "gyms": {
+    "0": {"map_id": 54, "name": "Pewter Gym", "city_map": 2, "badge": "Boulder"},
+    "1": {"map_id": 65, "name": "Cerulean Gym", "city_map": 3, "badge": "Cascade"}
+  }
+}
